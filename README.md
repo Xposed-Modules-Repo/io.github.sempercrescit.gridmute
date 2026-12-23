@@ -2,6 +2,10 @@
 
 GridMute 是一个用于抖音 Android 客户端的 Xposed 模块。它在搜索页识别并隐藏两列四行的推荐词，保留搜索历史和热榜，让你打开搜索页时可以直接输入想找的内容。
 
+## 为什么要屏蔽推荐格
+
+为减少搜索页中猜测性推荐内容对用户搜索意图的干扰，GridMute 将相关推荐区域隐藏，仅保留搜索历史与热榜。
+
 ![效果预览](https://raw.githubusercontent.com/SemperCrescit/GridMute/main/docs/screenshot.jpg)
 
 ## 特性
